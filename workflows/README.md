@@ -10,6 +10,7 @@ other clusters of the original runs.
     featurize_collection/ featurisation of all structures with the ecumetric model
     fps/                  the scaler of the metric, FPS of MAD-NEXT, per family FPS of the large datasets
     accretion/            anchor (accretion into MAD-NEXT), fps_fill (to 10M and 25M), cut_2pow24
+    qcml/                 accretion of QCML into MAD-CORE and its comparison with a fresh FPS
     voronoi/              assignment of every structure to its nearest MAD-CORE structure, cell FPS
     sketchmap/            sketch-map fit and projector
     gfre_lfre/            feature reconstruction errors (Fig. 3, SI Fig. 1), teacher features

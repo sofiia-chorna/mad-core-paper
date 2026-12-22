@@ -1,0 +1,20 @@
+[
+ {
+  "k_set_size": 4096,
+  "more_atoms_than": 10,
+  "structures": 820,
+  "fraction_of_atoms": 0.5077741407528642
+ },
+ {
+  "k_set_size": 16777216,
+  "more_atoms_than": 50,
+  "structures": 529882,
+  "fraction_of_atoms": 0.20939878653419364
+ },
+ {
+  "k_set_size": 16777216,
+  "more_atoms_than": 100,
+  "structures": 104314,
+  "fraction_of_atoms": 0.0731601836089723
+ }
+]

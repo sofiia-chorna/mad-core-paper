@@ -1,0 +1,23 @@
+{
+ "last_level_with_all_members": 12,
+ "deepest_level": 19,
+ "qcml_at_deepest_level": 145,
+ "from_finer_levels_at_deepest_level": 52,
+ "replaced_at_deepest_level": 197,
+ "retained_fraction_at_deepest_level": 0.9996242523193359,
+ "largest_radius_difference_at_powers_of_two": 0.008624674485262607,
+ "fresh_fps_comparison": {
+  "16384": {
+   "retained_by_accretion": 16378,
+   "retained_by_fresh_fps": 10585,
+   "radius_accretion": 1.319003026,
+   "radius_fresh_fps": 1.319263154
+  },
+  "12288": {
+   "retained_by_accretion": 11394,
+   "retained_by_fresh_fps": 7894,
+   "radius_accretion": 1.586258128,
+   "radius_fresh_fps": 1.429138495
+  }
+ }
+}
