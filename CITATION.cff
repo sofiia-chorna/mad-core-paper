@@ -5,7 +5,6 @@ type: software
 version: 1.0.0
 date-released: 2026-10-16
 license: BSD-3-Clause
-# FLAG: ORCID identifiers are not recorded in the source repositories; fill in before deposit
 authors:
   - family-names: Chorna
     given-names: Sofiia
@@ -22,7 +21,7 @@ authors:
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23266878
-    description: "Zenodo DOI reserved for this release (confirmed by the author, not yet published)"
+    description: "Zenodo record of version 1.0.0"
 repository-code: "https://github.com/sofiia-chorna/mad-core-paper"
 keywords:
   - atomistic machine learning
@@ -43,19 +42,53 @@ references:
       - family-names: Ceriotti
         given-names: Michele
     year: 2026
-    notes: "submitted; FLAG: add the journal or preprint identifier when available"
+    status: submitted
+    doi: 10.48550/arXiv.2610.21771
+    url: "https://arxiv.org/abs/2610.21771"
   - type: data
     title: "MAD-CORE"
-    doi: 10.24435/materialscloud:rs-tt
-    notes: "Materials Cloud Archive record; FLAG: the DOI did not resolve on 2026-10-16 (unpublished draft)"
+    authors:
+      - family-names: Chorna
+        given-names: Sofiia
+      - family-names: Malosso
+        given-names: Cesare
+      - family-names: Schmidt
+        given-names: Jonathan
+      - family-names: Ceriotti
+        given-names: Michele
+    doi: 10.24435/materialscloud:bz-bb
+    year: 2026
+    notes: "Materials Cloud Archive record"
   - type: data
     title: "MAD-COSMO"
+    authors:
+      - family-names: Chorna
+        given-names: Sofiia
+      - family-names: Malosso
+        given-names: Cesare
+      - family-names: Schmidt
+        given-names: Jonathan
+      - family-names: Ceriotti
+        given-names: Michele
     doi: 10.24435/materialscloud:58-wq
-    notes: "Materials Cloud Archive record; FLAG: the DOI did not resolve on 2026-10-16 (unpublished draft)"
+    year: 2026
+    notes: "Materials Cloud Archive record"
   - type: software
     title: "ecumetric model and sketch-map explorer"
+    authors:
+      - family-names: Chorna
+        given-names: Sofiia
+      - family-names: Malosso
+        given-names: Cesare
+      - family-names: Schmidt
+        given-names: Jonathan
+      - family-names: Ceriotti
+        given-names: Michele
     url: "https://huggingface.co/lab-cosmo/ecumetric"
     version: v1.0.0
   - type: software
     title: "coresets: multi-GPU farthest point sampling and accretion"
+    authors:
+      - family-names: Chorna
+        given-names: Sofiia
     url: "https://github.com/sofiia-chorna/coresets"

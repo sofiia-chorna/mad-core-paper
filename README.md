@@ -21,7 +21,7 @@ pip install -r environment/plot-requirements.txt
 bash scripts/draw_figures.sh python
 ```
 
-The structures are in the MAD-CORE (https://doi.org/10.24435/materialscloud:rs-tt) and
+The structures are in the MAD-CORE (https://doi.org/10.24435/materialscloud:bz-bb) and
 MAD-COSMO (https://doi.org/10.24435/materialscloud:58-wq) records on the Materials Cloud
 Archive.
 
